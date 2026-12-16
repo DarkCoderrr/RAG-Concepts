@@ -1,0 +1,6 @@
+langchain>=1.6
+langchain-ollama>=1.2
+langchain-community
+langchain-chroma
+langchain-text-splitters
+beautifulsoup4
