@@ -1,0 +1,9 @@
+Error E41: the coffee machine has no water. Fill the tank with cold water up to the line, close the lid and press Start to continue.
+
+Error E42: the brew group of the coffee machine is stuck. Switch it off, take the brew group out, rinse it and put it back.
+
+Error E43: the coffee machine is too hot. Switch it off at the wall, let it cool down for 30 minutes and then press Start.
+
+Cleaning: rinse the milk tube after every use. Remove limescale every two months with our descaling liquid, and wipe the outside dry.
+
+Weak coffee: the drink is thin or has little taste. Use a finer grind, or press Strong before you brew. Old beans also lose taste.

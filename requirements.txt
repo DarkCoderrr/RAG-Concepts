@@ -4,3 +4,12 @@ langchain-community
 langchain-chroma
 langchain-text-splitters
 beautifulsoup4
+# Step 7
+pypdf
+rank_bm25
+langchain-classic
+# Step 10 (crewai needs Python 3.10 to 3.13)
+crewai
+streamlit
+langsmith
+python-dotenv
